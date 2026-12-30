@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf8ef">
+  <title>Golden State Homes · California House Price Estimator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="estimate.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.25"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.4 7M4 4v6h6"/></symbol>
+  </svg>
+  <header>
+    <div class="inner mast">
+      <div class="brand">
+        <svg viewBox="0 0 52 42" width="46" height="38" aria-hidden="true">
+          <g fill="none" stroke="#c6502b" stroke-width="2.5" stroke-linecap="round">
+            <path d="M26 2v5m9-3-2 5m10-1-4 4m9 3-5 3M17 4l2 5M9 8l4 4M4 15l5 3"/>
+          </g>
+          <path fill="#e57039" d="M12 24a14 14 0 0 1 28 0Z"/>
+          <path fill="#903d25" d="M1 25q12-6 26-1t24-4v6q-11 7-25 2T1 29Z"/>
+          <path fill="#234e47" d="M3 32q10-5 24-1t21-1l-5 5q-7 4-18 0T7 35Zm8 6q6-3 15 0 5 2 11 1-11 6-26-1Z"/>
+        </svg>
+        Golden State Homes
+      </div>
+      <a href="https://github.com/Chirag22-a/Data-Analysis-and-Predictive-Modeling/tree/main/task-02-house-prices" target="_blank" rel="noopener">View source <svg class="icon"><use href="#arrow"/></svg></a>
+    </div>
+  </header>
+  <main class="inner">
+    <div class="intro">
+      <div class="eyebrow"><span></span>California &nbsp; / &nbsp; 1990 Census</div>
+      <h1>House price <em>estimator</em></h1>
+      <p>Pick a sample district or adjust its details to see the estimate change.</p>
+    </div>
+    <section class="postcard" aria-labelledby="value-label">
+      <img src="coast.svg" width="600" height="392" alt="Terracotta rooftops and palms on a California hillside overlooking the Pacific at sunset">
+      <div class="paper">
+        <h2 id="value-label">Estimated median home value</h2>
+        <output id="estimate" aria-labelledby="value-label" aria-live="polite">—</output>
+        <p id="status">Loading the regression model…</p>
+      </div>
+    </section>
+    <form id="housing">
+      <fieldset disabled id="controls">
+        <legend>District details</legend>
+        <div id="samples" role="group" aria-label="Sample districts"></div>
+        <div id="fields"></div>
+        <div class="actions">
+          <button id="revert" type="button"><svg class="icon"><use href="#reset"/></svg>Reset sample</button>
+          <span id="updated">Estimates update as you type</span>
+        </div>
+      </fieldset>
+    </form>
+  </main>
+  <footer class="inner">
+    <span>Linear regression <b>·</b> 20,640 districts <b>·</b> Test R² 0.576</span>
+    <button type="button" id="learn"><svg class="icon"><use href="#info"/></svg>How it works</button>
+  </footer>
+  <dialog id="notes" aria-labelledby="note-title">
+    <form method="dialog"><button aria-label="Close" class="close">×</button></form>
+    <h2 id="note-title">How it works</h2>
+    <p>Each sample represents one census block group in California. The model uses eight district measurements to estimate the median home value in 1990 dollars. It cannot price an individual home today.</p>
+    <p>Income is the district’s median household income. Rooms, bedrooms and occupants are averages per household. Population counts everyone in the district. Coordinates use decimal degrees, with negative longitude for locations west of Greenwich.</p>
+    <p>Linear regression learned from 16,512 districts. Across 4,128 held-out districts, the mean absolute error was about $53,320. This average does not describe the uncertainty of any single estimate.</p>
+    <p>The dataset caps values at about $500,000. The model can produce implausible results, especially for unusual combinations of features. All calculations run in your browser.</p>
+    <a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html" target="_blank" rel="noopener">California Housing dataset <svg class="icon"><use href="#arrow"/></svg></a>
+  </dialog>
+  <noscript>Enable JavaScript to use the estimator.</noscript>
+</body>
+</html>

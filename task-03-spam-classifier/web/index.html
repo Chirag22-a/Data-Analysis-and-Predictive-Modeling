@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7ff">
+<title>SpamLens · SMS Spam Classifier</title>
+<link rel="stylesheet" href="style.css">
+<script src="predict.js" defer></script>
+<script src="app.js" defer></script>
+<header>
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#5544db"/><circle cx="16" cy="16" r="8" fill="none" stroke="white" stroke-width="3"/><path d="M22 22l6 6M13 16h6" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>SpamLens</div>
+  <a href="https://github.com/Chirag22-a/Data-Analysis-and-Predictive-Modeling/tree/main/task-03-spam-classifier" target="_blank" rel="noopener">View source <svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main>
+  <div class="hero">
+    <div><h1>SMS spam <span>checker</span></h1><p>Try a sample or paste a message to see how the model reads it.</p></div>
+    <svg class="art" viewBox="0 0 310 155" aria-hidden="true">
+      <defs>
+        <linearGradient id="violet" x2=".3" y2="1"><stop stop-color="#9e95ff"/><stop offset="1" stop-color="#5942db"/></linearGradient>
+        <linearGradient id="glass" x2=".4" y2=".9"><stop stop-color="#f5faff"/><stop offset="1" stop-color="#aab8ff"/></linearGradient>
+      </defs>
+      <ellipse cx="168" cy="137" rx="94" ry="6" fill="#6153b9" opacity=".09"/>
+      <g transform="translate(78 38) rotate(-9 65 40)">
+        <rect y="6" width="136" height="87" rx="14" fill="#5342c7"/>
+        <rect width="136" height="87" rx="14" fill="url(#violet)"/>
+        <path d="M6 82 59 36Q68 29 77 36L130 82Q126 87 118 87H18Q10 87 6 82" fill="#867afa"/>
+        <path d="M1 12 58 58Q68 66 78 58L135 12Q133 0 122 0H14Q2 0 1 12" fill="#4235bb" opacity=".55"/>
+        <path d="M1 8 58 51Q68 59 78 51L135 8Q133 0 122 0H14Q2 0 1 8" fill="#b0a8ff" stroke="#c9c4ff" stroke-width="2"/>
+      </g>
+      <g transform="rotate(-5 210 81)">
+        <path d="m230 101 32 37" stroke="#27225a" stroke-width="15" stroke-linecap="round"/>
+        <circle cx="209" cy="76" r="34" fill="#262354"/><circle cx="209" cy="73" r="33" fill="url(#glass)" stroke="#38346d" stroke-width="6"/>
+        <path d="M191 67Q195 53 211 52" fill="none" stroke="white" opacity=".95" stroke-width="4" stroke-linecap="round"/>
+        <path d="M209 62V76M209 85v.5" fill="none" stroke="#4234bc" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <path fill="#f6934e" d="m66 19 4 13 13 4-13 4-4 13-4-13-13-4 13-4zm185-7 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+      <path fill="none" stroke="#968bff" stroke-linecap="round" stroke-width="4" d="M34 85h21M46 99h15M263 66h17M272 57v18"/>
+    </svg>
+  </div>
+  <div class="cards">
+    <form id="checker">
+      <div class="row"><label for="message">Your message</label><button id="clear" type="button">Clear</button></div>
+      <div class="input"><textarea id="message" maxlength="2000" rows="5" placeholder="Type or paste your SMS here…" spellcheck="false" required></textarea><small id="length"></small></div>
+      <div id="examples" role="group" aria-label="Example messages"></div>
+      <button class="action" id="run" disabled>Loading model…</button>
+    </form>
+    <section aria-live="polite" aria-atomic="true" id="result">
+      <div class="row"><h2>Prediction</h2><span class="badge">Naive Bayes</span></div>
+      <div class="outcome"><span id="icon"></span><strong id="verdict">Loading…</strong></div>
+      <div class="row"><span>Spam score</span><b id="number">—</b></div>
+      <div class="track"><div id="fill"></div></div>
+      <div id="explain"><h3 id="explanation"></h3><div id="terms"></div></div>
+      <p id="note">Preparing the English SMS classifier.</p>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to classify a message.</noscript>
+  <footer><span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Messages stay in this browser.</span>
+    <details><summary>About the model</summary>
+    <p>The model uses TF-IDF to weigh words and word pairs, then Multinomial Naive Bayes to score each SMS. Scores above 50% trigger a spam label.</p>
+    <p>On 1,115 held-out messages from the UCI SMS Spam Collection it recognized 111 of 149 spam messages. It can miss spam, especially in unfamiliar languages. A low score does not establish that a message is safe.</p>
+    </details>
+  </footer>
+</main>
+</html>

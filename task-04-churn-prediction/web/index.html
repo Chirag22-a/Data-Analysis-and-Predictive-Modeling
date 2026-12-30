@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore how a telecom customer’s contract, tenure and services affect a logistic regression churn score.">
+  <title>ChurnScope · Customer Churn Predictor</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2368efcb'/%3E%3Cpath d='M5 22h7l5-12 6 20 5-12h7' fill='none' stroke='%23091720' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <div class="brand">
+      <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="currentColor"/><path d="M6 22h7l4-12 6 20 5-12h6" fill="none" stroke="#091720" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      ChurnScope
+    </div>
+    <a href="https://github.com/Chirag22-a/Data-Analysis-and-Predictive-Modeling/tree/main/task-04-churn-prediction" target="_blank" rel="noopener noreferrer">View source
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+    </a>
+  </div></header>
+  <main class="wrap">
+    <div class="hero">
+      <h1>Customer churn predictor</h1>
+      <p>Change a customer’s plan or billing details to see how the churn score responds.</p>
+      <svg viewBox="0 0 440 140" id="wave" aria-hidden="true">
+        <defs><linearGradient id="fade">
+          <stop stop-color="#52efd1" stop-opacity="0"/>
+          <stop offset=".32" stop-color="#52efd1"/>
+          <stop offset=".72" stop-color="#72bcff"/>
+          <stop offset="1" stop-color="#8192ff" stop-opacity="0"/>
+        </linearGradient></defs>
+        <g id="lines" fill="none" stroke="url(#fade)"></g>
+      </svg>
+    </div>
+    <p id="loading" role="status">Loading the model…</p>
+    <noscript>This demo needs JavaScript to calculate scores in your browser.</noscript>
+    <div class="columns" id="dashboard" hidden>
+      <section class="card">
+        <div class="row">
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2c0-7 16-7 16 0v2"/></svg>
+            Customer profile
+          </h2>
+          <button type="button" id="reset" title="Restore selected sample">
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8.5 8.5 0 1 1 2 7"/></svg>Reset
+          </button>
+        </div>
+        <div id="samples" role="group" aria-label="Sample customer profiles"></div>
+        <form id="profile">
+          <div class="row">
+            <label for="tenure">Tenure</label>
+            <output id="months" for="tenure"></output>
+          </div>
+          <input type="range" min="0" max="72" step="1" name="tenure" id="tenure">
+          <div class="row scale" aria-hidden="true"><span>0 months</span><span>72 months</span></div>
+          <div id="basic" class="grid"></div>
+          <details>
+            <summary>More profile details
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+            </summary>
+            <div id="more" class="grid"></div>
+          </details>
+        </form>
+      </section>
+      <section class="card result">
+        <div class="row">
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13h5l3-9 4 16 3-10h5"/></svg>
+            Churn score
+          </h2>
+          <span class="status" id="status">Live estimate</span>
+        </div>
+        <div class="dial">
+          <svg viewBox="0 0 380 224" aria-hidden="true" id="gauge">
+            <defs>
+              <linearGradient id="signal"><stop stop-color="#53eab9"/><stop offset=".51" stop-color="#61e6ed"/><stop offset="1" stop-color="#96a8ff"/></linearGradient>
+              <radialGradient id="glow"><stop stop-color="#94edff" stop-opacity=".16"/><stop offset="1" stop-color="#94edff" stop-opacity="0"/></radialGradient>
+            </defs>
+            <ellipse cx="190" cy="140" rx="150" ry="120" fill="url(#glow)"/>
+            <g id="ticks"></g>
+            <g stroke-width="19" fill="none" stroke-linecap="round">
+              <path id="track" stroke="#2b3a4e"/>
+              <path id="arc" stroke="url(#signal)" pathLength="100"/>
+            </g>
+            <g id="marker"><circle r="18" fill="#a4eaff" opacity=".18"/><circle r="10" fill="#f5ffff"/><circle r="6" fill="#152635"/></g>
+            <g fill="#a8b9c9" text-anchor="middle" font-size="12">
+              <text x="49" y="219">0%</text><text x="190" y="13">50%</text><text x="331" y="219">100%</text>
+            </g>
+          </svg>
+          <div class="reading" role="status">
+            <div id="score">—</div>
+            <strong id="classification"></strong>
+          </div>
+        </div>
+        <p class="threshold" id="threshold">Classification threshold of 50%</p>
+        <div class="drivers">
+          <div class="row"><h3>Top contributors</h3><small>Log-odds</small></div>
+          <div id="bars"></div>
+          <p class="hint">Positive values raise the score. Negative values lower it.</p>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <p>Educational demo. Scores are uncalibrated and should not guide customer decisions.</p>
+      <p>IBM Telco sample <span>·</span> Logistic regression</p>
+    </footer>
+  </main>
+</body>
+</html>

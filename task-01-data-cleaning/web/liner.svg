@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 550 216">
+  <defs>
+    <linearGradient id="sea">
+      <stop stop-color="#9fc9c8" stop-opacity="0"/><stop offset=".27" stop-color="#90c6c4"/><stop offset=".7" stop-color="#96c7c5"/><stop offset="1" stop-color="#9fc9c8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#edaa69"/><stop offset="1" stop-color="#f8d7a7"/>
+    </linearGradient>
+    <linearGradient id="hull" x2="0" y2="1">
+      <stop stop-color="#23485c"/><stop offset=".75" stop-color="#112e43"/><stop offset="1" stop-color="#0c2235"/>
+    </linearGradient>
+    <pattern id="dots" width="7" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".95" fill="#fae9c5"/>
+    </pattern>
+    <pattern id="windows" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="4.5" height="4.5" rx=".5" fill="#20435a"/>
+    </pattern>
+    <pattern id="rail" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0h5M2 0v5" fill="none" stroke="#365365" stroke-width=".8"/>
+    </pattern>
+    <g id="stack" transform="skewX(8)">
+      <rect x="-10" y="-34" width="21" height="36" fill="#df883d"/>
+      <rect x="-10" y="-34" width="21" height="9" fill="#17394c"/>
+      <path d="M-10-34h5V1h-5z" fill="#0f354a" opacity=".24"/>
+      <path d="M6-24h2V1H6z" fill="#f8bb68"/>
+      <path d="M-11-34h23M-10-25h21" stroke="#17394c" stroke-width="1.3"/>
+      <path d="M-9-30-23 1M10-29 23 1" stroke="#405e67" stroke-width=".65" fill="none"/>
+    </g>
+    <g id="boat">
+      <path d="M0 0h18l-3 4H3z" fill="#e2b988" stroke="#47636d" stroke-width=".8"/>
+      <path d="M0 4v-6h3m15 6v-6h-3" stroke="#3b5e6d" fill="none" stroke-width=".8"/>
+    </g>
+    <g id="bird"><path d="M0 1q5-2 9 3 2-6 8-6" fill="none" stroke="#1f4858" stroke-width="1.6" stroke-linecap="round"/></g>
+  </defs>
+  <circle cx="383" cy="99" r="77" fill="url(#sun)"/>
+  <g fill="none" stroke="#fbf9f2" stroke-width="2.5">
+    <path d="M402 69h89M380 75h86M310 116h180M300 124h170M323 132h158M298 141h166"/>
+  </g>
+  <g fill="#97b4b7" opacity=".28">
+    <path d="M286 79C269 60 238 59 204 54S157 35 124 36c28-6 46-3 62 2 23 6 30-2 50 8 15 7 35 2 61 29z"/>
+    <path d="M230 76C176 65 190 59 134 57L72 44c33 0 71-3 96 3 33 8 40 4 73 26z"/>
+    <path d="M178 81C146 69 130 72 101 70L34 61c35-6 55-4 76-1 44 5 52 4 78 19z"/>
+  </g>
+  <use xlink:href="#bird" transform="translate(454 38) rotate(7)"/>
+  <use xlink:href="#bird" transform="translate(477 56) scale(.75) rotate(12)"/>
+  <use xlink:href="#bird" transform="translate(323 22) scale(.67) rotate(-9)"/>
+  <path d="M0 169Q102 167 193 164l276-2 80 7-21 3 22 6-80 3 10 7-105 3 29 5-102 4-151-4 67-5-157-6 35-4-90-7 52-2z" fill="url(#sea)"/>
+  <g fill="none" stroke="#4a686e" stroke-width=".8">
+    <path d="M44 139 110 63l74 45M106 36l10 103M114 68h277l101 66M391 44l-66 62m65-49 57 82M97 79h33m243-13h36"/>
+    <path d="M111 42 42 136M110 50q120 14 282-1l117 83M110 55q120 14 282-1l117 83" stroke-width=".65"/>
+    <path d="M106 36l10 103M390 29l10 103" stroke-width="2.3" stroke="#956445"/>
+  </g>
+  <path fill="#d35b3f" d="M105 37c-7 6-13-3-21 2v12c7-6 15 4 22-2z"/>
+  <path d="M390 31l-17 6 18 3" fill="#c7523c"/>
+  <g transform="rotate(-1 260 143)">
+    <use xlink:href="#stack" x="190" y="110"/><use xlink:href="#stack" x="244" y="109"/>
+    <use xlink:href="#stack" x="298" y="109"/><use xlink:href="#stack" x="352" y="109"/>
+    <path d="M65 142v-8h51v-7h23v-10h12v-8h225v5h22v10h16v11h71v9z" fill="#fff9e9" stroke="#35566a"/>
+    <path d="M90 140v-5h333v5zM119 133v-7h290v7zM141 124v-6h245v6zM367 117v-5h24v5z" fill="url(#windows)"/>
+    <path d="M51 132h60v5H51zM418 130h82v5h-82zM135 111h251v5H135z" fill="url(#rail)"/>
+    <path d="M111 125h298m-274-9h255M64 133h52m300 2h81" stroke="#123448" fill="none" stroke-width="1.4"/>
+    <use xlink:href="#boat" x="149" y="107"/><use xlink:href="#boat" x="171" y="107"/>
+    <use xlink:href="#boat" x="193" y="107"/><use xlink:href="#boat" x="215" y="107"/>
+    <use xlink:href="#boat" x="271" y="107"/><use xlink:href="#boat" x="293" y="107"/>
+    <use xlink:href="#boat" x="315" y="107"/><use xlink:href="#boat" x="337" y="107"/>
+    <path d="M28 130 116 134v5h16v-5h277v6h27v-5l75-5-14 31-16 13-401-2-6-12Q37 158 28 130z" fill="url(#hull)"/>
+    <path d="M36 136 124 142h296l84-5" stroke="#dda05d" stroke-width="1.3" fill="none"/>
+    <path d="M45 141 117 145l305 1 68-4-7 11-400 1-28-5z" fill="url(#dots)"/>
+    <path d="M75 162h422l-14 12H80z" fill="#ae4b32"/>
+    <path d="M350 154h81m-272 4h54" stroke="#86a3ae" stroke-width=".6"/>
+    <circle cx="495" cy="144" r="2.5" fill="#0a1e2c"/>
+    <text x="452" y="159" fill="#f7dfaf" font-family="Georgia,serif" font-size="6.2" letter-spacing="1">TITANIC</text>
+  </g>
+  <path d="m4 172 24 1 29-4 31 1 72 3 86-3 55 2 80-3 84 1 32-6 10 1 20-2-14 5 31 1-44 8-84 3-127-2-52 4-140-3-74-4z" fill="url(#sea)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M31 172h63l18 2h98m-42 3h136m40-3 120-2 58-6m-44 14h31m-383 5h63m-30 6h107m125-3h72m-180 9h79" stroke="#4c949c" stroke-width="1.8"/>
+    <path d="M30 176h30m12 2h66l29 2h65m1-6h50m-12 9h94m-59-8h82m-207 14h56m55 2h44m-26-5h85l17-2h42m-42-7h59l33-7" stroke="#fffdf6" stroke-width="2.5"/>
+  </g>
+</svg>

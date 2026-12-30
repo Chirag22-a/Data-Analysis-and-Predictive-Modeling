@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "cp data/titanic.csv reports/titanic_cleaned.csv web/",
+  "outputDirectory": "web"
+}
