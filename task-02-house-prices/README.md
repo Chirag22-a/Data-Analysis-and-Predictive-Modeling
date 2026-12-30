@@ -1,5 +1,9 @@
 # Task 02 - Linear Regression House Prices
 
+**[Open Golden State Homes live ↗](https://golden-state-homes.vercel.app/)** · [All four demos](../README.md#live-demos)
+
+[![Golden State Homes estimates a median home value of $284,856 for the Oakland example in 1990 dollars.](../docs/screenshots/Golden-State-Homes.jpg)](https://golden-state-homes.vercel.app/)
+
 Loads the California Housing dataset, imputes missing numeric values, makes a reproducible train/test split, trains a scaled multiple Linear Regression pipeline and evaluates MSE, RMSE, MAE and R-squared. It saves actual-vs-predicted and residual plots plus a short report.
 
 ## Run

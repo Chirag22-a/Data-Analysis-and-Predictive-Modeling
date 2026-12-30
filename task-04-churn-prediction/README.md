@@ -1,5 +1,9 @@
 # Task 04 — Customer Churn Prediction
 
+**[Open ChurnScope live ↗](https://churnscope-telco.vercel.app/)** · [All four demos](../README.md#live-demos)
+
+[![ChurnScope scores a new customer profile at 78.0% and shows the largest model contributions.](../docs/screenshots/ChurnScope.jpg)](https://churnscope-telco.vercel.app/)
+
 This project estimates which customers in a sample telecom dataset are more likely to leave. It imputes missing values, one-hot encodes categories, compares Logistic Regression and Random Forest, and selects the model with the higher test ROC-AUC. The saved pipeline includes all preprocessing steps.
 
 ## Train on Windows

@@ -1,5 +1,9 @@
 # Task 03 — Spam Message Classifier
 
+**[Open SpamLens live ↗](https://spamlens-sms.vercel.app/)** · [All four demos](../README.md#live-demos)
+
+[![SpamLens flags the prize offer as likely spam and highlights the terms that increased its score.](../docs/screenshots/SpamLens.jpg)](https://spamlens-sms.vercel.app/)
+
 This project trains a text classifier to label a message as spam or ham (not spam). It uses tokenization and English stop-word removal through TF-IDF, followed by Multinomial Naive Bayes. A stratified train/test split keeps the spam/ham balance similar in both sets.
 
 ## Run on Windows

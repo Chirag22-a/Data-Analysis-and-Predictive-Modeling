@@ -1,5 +1,9 @@
 # Task 01 - Data Cleaning and Visualization
 
+**[Open Titanic Explorer live ↗](https://titanic-explorer-sable.vercel.app/)** · [All four demos](../README.md#live-demos)
+
+[![Titanic Explorer shows 784 cleaned records, survival by ticket class and a comparison of missing values.](../docs/screenshots/Titanic-Explorer.jpg)](https://titanic-explorer-sable.vercel.app/)
+
 Cleans the open Titanic passenger dataset: reports missing values and duplicates, imputes numeric/categorical fields, fixes types, flags extreme numeric values with the IQR rule, and produces EDA plots and a cleaned CSV.
 
 ## Run
