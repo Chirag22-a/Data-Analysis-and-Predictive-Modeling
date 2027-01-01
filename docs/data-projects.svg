@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="310" viewBox="0 0 1240 310" role="img" aria-labelledby="title info">
+<title id="title">Data Analysis &amp; Predictive Modeling | Chirag Aggarwal</title>
+<desc id="info">Titanic Explorer. Survival rates in 784 cleaned records, grouped by ticket class. First 63.1%, second 50.9%, third 25.7%.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".28"><stop stop-color="#09162b"/><stop offset="1" stop-color="#1b223e"/></linearGradient>
+<radialGradient id="wash"><stop stop-color="#5a3b81" stop-opacity=".5"/><stop offset="1" stop-color="#16354F" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect x="0" y="0" width="1240" height="310" rx="22" fill="#fff" /></clipPath></defs>
+<g font-family="Arial, Helvetica, sans-serif" clip-path="url(#frame)">
+<rect x="0" y="0" width="1240" height="310" rx="0" fill="url(#bg)" />
+<ellipse cx="725" cy="340" rx="570" ry="425" fill="url(#wash)"/>
+<rect x="50" y="54" width="6" height="10" rx="2" fill="#4DE2C3" />
+<rect x="60" y="46" width="6" height="18" rx="2" fill="#FFAE69" />
+<rect x="70" y="38" width="6" height="26" rx="2" fill="#B3A0FF" />
+<text x="96" y="63" font-size="19" font-weight="700" fill="#FFAE69" letter-spacing="2.7">CHIRAG AGGARWAL</text>
+<rect x="658" y="40" width="1" height="230" rx="0" fill="#456079" opacity=".66"/>
+<text x="46" y="136" font-size="57" font-weight="700" fill="#f7fbff" letter-spacing="-2.1">Data Analysis &amp;</text>
+<text x="46" y="199" font-size="57" font-weight="700" fill="#f7fbff" letter-spacing="-2.1">Predictive Modeling</text>
+<text x="50" y="260" font-size="24" font-weight="400" fill="#c3d7e8" >Python</text>
+<circle cx="145" cy="252" r="3" fill="#FFAE69" />
+<text x="167" y="260" font-size="24" font-weight="400" fill="#c3d7e8" >pandas</text>
+<circle cx="272" cy="252" r="3" fill="#FFAE69" />
+<text x="294" y="260" font-size="24" font-weight="400" fill="#c3d7e8" >scikit-learn</text>
+<circle cx="434" cy="252" r="3" fill="#FFAE69" />
+<text x="456" y="260" font-size="24" font-weight="400" fill="#c3d7e8" >JavaScript</text>
+<text x="709" y="61" font-size="18" font-weight="700" fill="#FFAE69" letter-spacing="2.2">TITANIC EXPLORER</text>
+<text x="1189" y="61" font-size="19" font-weight="400" fill="#c3d7e8" text-anchor="end">Survival by class</text>
+<circle cx="777" cy="153" r="57" fill="none" stroke="#384968" stroke-width="11"/>
+<circle cx="777" cy="153" r="57" fill="none" stroke="#4DE2C3" stroke-width="11" stroke-linecap="round" stroke-dasharray="225.930 358.142" transform="rotate(-90 777 153)"/>
+<text x="777" y="162" font-size="26" font-weight="700" fill="#f7fbff" text-anchor="middle">63.1%</text>
+<text x="777" y="250" font-size="22" font-weight="600" fill="#c3d7e8" text-anchor="middle">First</text>
+<text x="777" y="276" font-size="18" font-weight="400" fill="#c3d7e8" text-anchor="middle">135 / 214</text>
+<circle cx="949" cy="153" r="57" fill="none" stroke="#384968" stroke-width="11"/>
+<circle cx="949" cy="153" r="57" fill="none" stroke="#FFAE69" stroke-width="11" stroke-linecap="round" stroke-dasharray="182.327 358.142" transform="rotate(-90 949 153)"/>
+<text x="949" y="162" font-size="26" font-weight="700" fill="#f7fbff" text-anchor="middle">50.9%</text>
+<text x="949" y="250" font-size="22" font-weight="600" fill="#c3d7e8" text-anchor="middle">Second</text>
+<text x="949" y="276" font-size="18" font-weight="400" fill="#c3d7e8" text-anchor="middle">84 / 165</text>
+<circle cx="1121" cy="153" r="57" fill="none" stroke="#384968" stroke-width="11"/>
+<circle cx="1121" cy="153" r="57" fill="none" stroke="#B3A0FF" stroke-width="11" stroke-linecap="round" stroke-dasharray="91.967 358.142" transform="rotate(-90 1121 153)"/>
+<text x="1121" y="162" font-size="26" font-weight="700" fill="#f7fbff" text-anchor="middle">25.7%</text>
+<text x="1121" y="250" font-size="22" font-weight="600" fill="#c3d7e8" text-anchor="middle">Third</text>
+<text x="1121" y="276" font-size="18" font-weight="400" fill="#c3d7e8" text-anchor="middle">104 / 405</text>
+</g>
+</svg>
